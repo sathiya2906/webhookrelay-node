@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: webhookrelay-node
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: node src/server.js
+    healthCheckPath: /health
